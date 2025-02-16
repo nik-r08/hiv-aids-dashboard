@@ -1,0 +1,81 @@
+region,year,know_status_pct,on_treatment_pct,viral_suppression_pct
+Sub-Saharan Africa,2015,58.1,44.7,39.5
+Sub-Saharan Africa,2016,61.1,50.8,41.6
+Sub-Saharan Africa,2017,64.9,52.9,47.3
+Sub-Saharan Africa,2018,67.6,58.7,49.5
+Sub-Saharan Africa,2019,70.0,62.8,53.9
+Sub-Saharan Africa,2020,74.8,65.0,60.0
+Sub-Saharan Africa,2021,76.5,71.1,64.0
+Sub-Saharan Africa,2022,80.5,75.3,67.8
+Sub-Saharan Africa,2023,84.0,77.8,69.8
+Sub-Saharan Africa,2024,88.3,81.4,76.1
+South & South-East Asia,2015,50.4,40.3,32.2
+South & South-East Asia,2016,53.4,43.9,36.4
+South & South-East Asia,2017,57.1,47.3,38.2
+South & South-East Asia,2018,60.6,51.0,42.3
+South & South-East Asia,2019,62.6,54.0,46.8
+South & South-East Asia,2020,66.2,59.0,51.6
+South & South-East Asia,2021,67.6,61.8,55.5
+South & South-East Asia,2022,72.3,65.9,59.8
+South & South-East Asia,2023,76.0,68.6,62.4
+South & South-East Asia,2024,78.1,72.0,64.6
+Eastern Europe & Central Asia,2015,42.5,27.2,25.5
+Eastern Europe & Central Asia,2016,43.9,29.2,27.0
+Eastern Europe & Central Asia,2017,43.7,33.8,30.2
+Eastern Europe & Central Asia,2018,47.7,35.8,34.0
+Eastern Europe & Central Asia,2019,50.2,37.2,36.1
+Eastern Europe & Central Asia,2020,55.2,40.8,38.3
+Eastern Europe & Central Asia,2021,57.0,42.6,39.5
+Eastern Europe & Central Asia,2022,59.3,47.6,43.2
+Eastern Europe & Central Asia,2023,59.7,50.4,44.8
+Eastern Europe & Central Asia,2024,62.7,51.3,49.6
+Latin America & Caribbean,2015,53.5,41.7,34.5
+Latin America & Caribbean,2016,55.8,45.6,35.2
+Latin America & Caribbean,2017,58.7,49.0,40.4
+Latin America & Caribbean,2018,62.5,52.3,47.1
+Latin America & Caribbean,2019,66.8,55.8,49.0
+Latin America & Caribbean,2020,68.3,59.5,53.1
+Latin America & Caribbean,2021,70.8,62.6,57.3
+Latin America & Caribbean,2022,75.3,66.7,61.3
+Latin America & Caribbean,2023,77.2,71.5,65.0
+Latin America & Caribbean,2024,81.0,75.5,67.5
+Western & Central Europe,2015,59.6,48.7,41.8
+Western & Central Europe,2016,63.2,51.9,46.7
+Western & Central Europe,2017,66.7,57.6,51.7
+Western & Central Europe,2018,70.5,62.8,57.5
+Western & Central Europe,2019,73.5,65.5,60.3
+Western & Central Europe,2020,77.2,70.8,65.3
+Western & Central Europe,2021,80.0,75.2,71.0
+Western & Central Europe,2022,85.4,79.5,75.1
+Western & Central Europe,2023,87.5,84.5,79.4
+Western & Central Europe,2024,92.6,87.2,84.6
+North America,2015,58.8,45.8,41.7
+North America,2016,62.3,48.8,43.2
+North America,2017,63.7,53.9,46.8
+North America,2018,69.9,57.6,51.9
+North America,2019,71.9,64.0,56.0
+North America,2020,77.8,67.2,61.1
+North America,2021,79.9,70.9,63.1
+North America,2022,82.7,75.5,69.3
+North America,2023,85.1,78.8,75.4
+North America,2024,91.2,82.9,79.0
+Middle East & North Africa,2015,33.4,22.5,18.1
+Middle East & North Africa,2016,37.4,26.1,20.9
+Middle East & North Africa,2017,37.5,30.5,24.8
+Middle East & North Africa,2018,42.1,30.6,25.6
+Middle East & North Africa,2019,40.4,34.5,26.3
+Middle East & North Africa,2020,44.1,34.1,29.0
+Middle East & North Africa,2021,45.1,36.8,31.1
+Middle East & North Africa,2022,47.4,40.4,32.7
+Middle East & North Africa,2023,50.2,43.0,35.4
+Middle East & North Africa,2024,51.3,43.8,39.2
+East Asia & Pacific,2015,49.6,36.9,30.5
+East Asia & Pacific,2016,51.3,41.5,33.7
+East Asia & Pacific,2017,55.0,43.4,35.8
+East Asia & Pacific,2018,58.8,48.8,39.4
+East Asia & Pacific,2019,61.7,48.9,42.7
+East Asia & Pacific,2020,64.1,53.5,45.7
+East Asia & Pacific,2021,66.5,58.1,49.8
+East Asia & Pacific,2022,67.9,59.1,52.7
+East Asia & Pacific,2023,73.5,61.9,56.2
+East Asia & Pacific,2024,75.5,69.4,59.6

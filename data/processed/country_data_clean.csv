@@ -1,0 +1,83 @@
+country,iso_code,region,population_millions,prevalence_pct,plhiv_estimate,new_infections_2023,aids_deaths_2023,art_coverage_pct,know_status_pct,viral_suppression_pct,treatment_gap,plhiv_rank,prevalence_rank,gap_first_95,gap_second_95,gap_third_95
+Eswatini,SWZ,Sub-Saharan Africa,1.2,26.8,192960,10716,5419,59.1,73.6,50.0,78920,28,1,21.4,35.9,45.0
+Lesotho,LSO,Sub-Saharan Africa,2.3,21.1,291180,17018,6314,83.9,98.0,70.8,46879,23,2,0.0,11.1,24.2
+Botswana,BWA,Sub-Saharan Africa,2.6,20.3,316680,8286,8427,68.5,76.9,60.4,99754,22,3,18.1,26.5,34.6
+South Africa,ZAF,Sub-Saharan Africa,60.4,17.9,6486960,244024,123706,74.0,86.6,68.4,1686609,1,4,8.4,21.0,26.6
+Zimbabwe,ZWE,Sub-Saharan Africa,16.7,11.6,1162320,39167,21046,64.1,71.0,51.8,417272,9,5,24.0,30.9,43.2
+Mozambique,MOZ,Sub-Saharan Africa,33.9,11.5,2339100,101092,33158,88.8,98.0,75.7,261979,2,6,0.0,6.2,19.3
+Namibia,NAM,Sub-Saharan Africa,2.6,11.4,177840,6414,7080,70.5,81.8,61.6,52462,30,7,13.2,24.5,33.4
+Zambia,ZMB,Sub-Saharan Africa,20.6,11.1,1371960,61500,22005,85.8,97.0,76.0,194818,7,8,0.0,9.2,19.0
+Malawi,MWI,Sub-Saharan Africa,20.4,8.1,991440,41363,16688,68.8,74.2,60.0,309329,11,9,20.8,26.2,35.0
+Uganda,UGA,Sub-Saharan Africa,48.6,5.2,1516320,62677,54737,88.7,98.0,80.6,171344,6,10,0.0,6.3,14.4
+Kenya,KEN,Sub-Saharan Africa,55.1,4.0,1322400,68458,24164,59.6,72.5,48.8,534249,8,12,22.5,35.4,46.2
+Tanzania,TZA,Sub-Saharan Africa,65.5,4.4,1729200,66586,68181,85.7,98.0,70.5,247275,4,11,0.0,9.3,24.5
+Cameroon,CMR,Sub-Saharan Africa,28.6,2.7,463320,16222,8605,71.9,85.6,63.9,130192,17,13,9.4,23.1,31.1
+Nigeria,NGA,Sub-Saharan Africa,223.8,1.3,1745640,70612,43239,62.1,74.7,53.3,661597,3,19,20.3,32.9,41.7
+Côte d'Ivoire,CIV,Sub-Saharan Africa,28.9,2.1,364140,13219,12681,75.2,88.9,71.2,90306,20,15,6.1,19.8,23.8
+Ghana,GHA,Sub-Saharan Africa,34.1,1.7,347820,9745,4618,81.8,92.5,77.1,63303,21,16,2.5,13.2,17.9
+Ethiopia,ETH,Sub-Saharan Africa,126.5,0.9,683100,38064,8110,84.9,94.3,78.7,103148,15,23,0.7,10.1,16.3
+Senegal,SEN,Sub-Saharan Africa,17.3,0.3,31140,1403,1176,85.9,95.4,75.3,4390,45,43,0.0,9.1,19.7
+Rwanda,RWA,Sub-Saharan Africa,14.1,2.4,203040,9930,6248,55.7,65.4,50.3,89946,26,14,29.6,39.3,44.7
+Democratic Republic of the Congo,COD,Sub-Saharan Africa,102.3,0.7,429660,22418,7889,59.7,67.7,51.0,173152,19,26,27.3,35.3,44.0
+India,IND,South & South-East Asia,1428.6,0.2,1714320,102709,51951,52.4,66.9,42.0,816016,5,55,28.1,42.6,53.0
+Thailand,THA,South & South-East Asia,71.8,1.0,430800,21330,15088,74.0,81.9,59.4,112008,18,21,13.1,21.0,35.6
+Indonesia,IDN,South & South-East Asia,277.5,0.4,666000,33804,19817,70.9,77.3,64.7,193805,16,34,17.7,24.1,30.3
+Myanmar,MMR,South & South-East Asia,54.6,0.6,196560,4627,4841,71.8,85.3,64.1,55429,27,29,9.7,23.2,30.9
+Vietnam,VNM,South & South-East Asia,98.9,0.3,178020,4030,3643,47.7,56.8,41.1,93104,29,43,38.2,47.3,53.9
+Cambodia,KHM,South & South-East Asia,16.9,0.5,50700,1160,1959,48.9,62.0,46.1,25907,39,31,33.0,46.1,48.9
+Nepal,NPL,South & South-East Asia,30.9,0.1,18540,742,627,63.3,71.3,51.4,6804,49,68,23.7,31.7,43.6
+Philippines,PHL,South & South-East Asia,117.3,0.2,140760,5083,2654,69.7,75.3,56.6,42650,32,55,19.7,25.3,38.4
+Pakistan,PAK,South & South-East Asia,240.5,0.1,144300,8249,3196,53.1,60.9,48.9,67676,31,68,34.1,41.9,46.1
+Bangladesh,BGD,South & South-East Asia,172.9,0.01,10374,301,303,76.7,84.9,66.9,2417,68,81,10.1,18.3,28.1
+Russia,RUS,Eastern Europe & Central Asia,143.8,1.2,1035360,47536,14171,64.4,75.4,55.0,368588,10,20,19.6,30.6,40.0
+Ukraine,UKR,Eastern Europe & Central Asia,36.7,1.0,220200,9564,6329,61.7,71.7,53.5,84336,25,21,23.3,33.3,41.5
+Uzbekistan,UZB,Eastern Europe & Central Asia,10.0,0.2,12000,582,416,37.2,49.0,31.1,7535,63,55,46.0,57.8,63.9
+Kazakhstan,KAZ,Eastern Europe & Central Asia,10.0,0.3,18000,462,598,59.1,69.6,51.9,7362,53,43,25.4,35.9,43.1
+Tajikistan,TJK,Eastern Europe & Central Asia,10.0,0.2,12000,304,346,43.1,53.1,36.4,6828,63,55,41.9,51.9,58.6
+Belarus,BLR,Eastern Europe & Central Asia,10.0,0.3,18000,360,456,36.6,49.1,31.0,11412,53,43,45.9,58.4,64.0
+Moldova,MDA,Eastern Europe & Central Asia,10.0,0.6,36000,810,1266,36.4,44.2,33.0,22896,44,29,50.8,58.6,62.0
+Georgia,GEO,Eastern Europe & Central Asia,10.0,0.3,18000,587,235,35.1,42.6,32.0,11682,53,43,52.4,59.9,63.0
+Kyrgyzstan,KGZ,Eastern Europe & Central Asia,10.0,0.2,12000,390,404,45.8,53.5,42.4,6504,63,55,41.5,49.2,52.6
+Azerbaijan,AZE,Eastern Europe & Central Asia,10.0,0.1,6000,210,233,61.8,71.1,57.8,2292,73,68,23.9,33.2,37.2
+Brazil,BRA,Latin America & Caribbean,216.4,0.6,779040,27660,22577,48.1,60.0,42.1,404321,14,29,35.0,46.9,52.9
+Mexico,MEX,Latin America & Caribbean,128.9,0.3,232020,11258,6958,69.6,74.7,57.5,70534,24,43,20.3,25.4,37.5
+Colombia,COL,Latin America & Caribbean,52.1,0.4,125040,6014,2368,78.8,91.4,74.3,26508,33,34,3.6,16.2,20.7
+Haiti,HTI,Latin America & Caribbean,11.7,1.7,119340,2616,2482,48.7,61.5,43.7,61221,34,16,33.5,46.3,51.3
+Dominican Republic,DOM,Latin America & Caribbean,10.0,0.9,54000,2068,878,78.5,88.5,67.9,11610,38,23,6.5,16.5,27.1
+Guatemala,GTM,Latin America & Caribbean,10.0,0.3,18000,912,404,57.9,66.6,46.8,7578,53,43,28.4,37.1,48.2
+Honduras,HND,Latin America & Caribbean,10.0,0.3,18000,833,435,73.8,87.3,61.4,4716,53,43,7.7,21.2,33.6
+Argentina,ARG,Latin America & Caribbean,10.0,0.4,24000,1063,452,75.8,83.0,68.4,5808,47,34,12.0,19.2,26.6
+Peru,PER,Latin America & Caribbean,10.0,0.3,18000,587,528,49.8,61.3,45.3,9036,53,43,33.7,45.2,49.7
+Jamaica,JAM,Latin America & Caribbean,10.0,1.4,84000,4671,1564,58.8,71.0,48.8,34608,36,18,24.0,36.2,46.2
+France,FRA,Western & Central Europe,64.8,0.3,116640,4739,2102,82.4,87.9,67.3,20528,35,43,7.1,12.6,27.7
+United Kingdom,GBR,Western & Central Europe,67.7,0.2,81240,2721,859,91.7,96.9,78.6,6742,37,55,0.0,3.3,16.4
+Spain,ESP,Western & Central Europe,10.0,0.3,18000,651,466,77.5,86.6,67.7,4050,53,43,8.4,17.5,27.3
+Italy,ITA,Western & Central Europe,10.0,0.2,12000,702,306,86.9,92.0,75.6,1571,63,55,3.0,8.1,19.4
+Germany,DEU,Western & Central Europe,83.3,0.1,49980,2544,1281,88.6,96.7,81.1,5697,40,68,0.0,6.4,13.9
+Portugal,PRT,Western & Central Europe,10.0,0.4,24000,1219,821,94.5,98.0,75.9,1320,47,34,0.0,0.5,19.1
+Netherlands,NLD,Western & Central Europe,10.0,0.2,12000,380,398,77.4,85.1,62.1,2711,63,55,9.9,17.6,32.9
+Belgium,BEL,Western & Central Europe,10.0,0.2,12000,240,227,85.4,93.8,73.0,1751,63,55,1.2,9.6,22.0
+Switzerland,CHE,Western & Central Europe,10.0,0.2,12000,251,443,87.9,98.0,81.5,1452,63,55,0.0,7.1,13.5
+Sweden,SWE,Western & Central Europe,10.0,0.1,6000,215,114,90.7,98.0,78.8,558,73,68,0.0,4.3,16.2
+United States,USA,North America,339.9,0.4,815760,32110,26449,76.3,83.6,63.9,193335,13,34,11.4,18.7,31.1
+Canada,CAN,North America,40.1,0.2,48120,2776,1614,84.5,90.1,79.7,7458,41,55,4.9,10.5,15.3
+Iran,IRN,Middle East & North Africa,10.0,0.1,6000,138,125,79.7,90.1,75.3,1218,73,68,4.9,15.3,19.7
+Morocco,MAR,Middle East & North Africa,10.0,0.1,6000,269,200,52.9,59.8,43.4,2826,73,68,35.2,42.1,51.6
+Egypt,EGY,Middle East & North Africa,10.0,0.01,600,27,12,65.2,71.7,60.1,208,81,81,23.3,29.8,34.9
+Tunisia,TUN,Middle East & North Africa,10.0,0.04,2400,136,44,68.6,76.2,58.4,753,78,76,18.8,26.4,36.6
+Sudan,SDN,Middle East & North Africa,10.0,0.2,12000,269,173,61.4,75.4,55.7,4632,63,55,19.6,33.6,39.3
+Somalia,SOM,Middle East & North Africa,10.0,0.1,6000,152,232,45.3,56.6,39.3,3282,73,68,38.4,49.7,55.7
+Djibouti,DJI,Middle East & North Africa,10.0,0.8,48000,2264,589,63.5,71.0,55.6,17520,42,25,24.0,31.5,39.4
+Lebanon,LBN,Middle East & North Africa,10.0,0.04,2400,100,55,54.6,67.7,47.5,1089,78,76,27.3,40.4,47.5
+Algeria,DZA,Middle East & North Africa,10.0,0.1,6000,170,68,46.5,53.2,40.3,3210,73,68,41.8,48.5,54.7
+Libya,LBY,Middle East & North Africa,10.0,0.1,6000,324,103,74.5,89.3,68.5,1530,73,68,5.7,20.5,26.5
+China,CHN,East Asia & Pacific,1425.7,0.1,855420,51147,26818,78.6,85.6,74.1,183059,12,68,9.4,16.4,20.9
+Japan,JPN,East Asia & Pacific,123.3,0.02,14796,554,411,79.3,90.0,66.6,3062,59,79,5.0,15.7,28.4
+Australia,AUS,East Asia & Pacific,26.4,0.1,15840,437,535,47.6,58.8,45.0,8300,58,68,36.2,47.4,50.0
+Papua New Guinea,PNG,East Asia & Pacific,10.0,0.7,42000,1716,1651,76.8,91.2,72.5,9744,43,26,3.8,18.2,22.5
+Malaysia,MYS,East Asia & Pacific,10.0,0.4,24000,1169,418,71.5,78.1,62.3,6840,47,34,16.9,23.5,32.7
+South Korea,KOR,East Asia & Pacific,10.0,0.03,1800,76,59,67.4,79.1,55.6,586,80,78,15.9,27.6,39.4
+New Zealand,NZL,East Asia & Pacific,10.0,0.1,6000,205,226,62.5,67.6,50.1,2250,73,68,27.4,32.5,44.9
+Mongolia,MNG,East Asia & Pacific,10.0,0.01,600,19,21,53.0,64.3,44.2,282,81,81,30.7,42.0,50.8
+Fiji,FJI,East Asia & Pacific,10.0,0.1,6000,127,146,70.5,76.5,60.9,1770,73,68,18.5,24.5,34.1
+Lao PDR,LAO,East Asia & Pacific,10.0,0.3,18000,646,676,68.2,74.4,57.5,5724,53,43,20.6,26.8,37.5

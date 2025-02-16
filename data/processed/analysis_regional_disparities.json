@@ -1,0 +1,65 @@
+{
+  "regional_breakdown": [
+    {
+      "region": "Sub-Saharan Africa",
+      "plhiv": 27191824,
+      "new_infections": 734179,
+      "art_coverage_pct": 79.3,
+      "share_of_global_pct": 71.1
+    },
+    {
+      "region": "South & South-East Asia",
+      "plhiv": 3808991,
+      "new_infections": 91415,
+      "art_coverage_pct": 79.4,
+      "share_of_global_pct": 10.0
+    },
+    {
+      "region": "Latin America & Caribbean",
+      "plhiv": 2258306,
+      "new_infections": 54199,
+      "art_coverage_pct": 76.4,
+      "share_of_global_pct": 5.9
+    },
+    {
+      "region": "Eastern Europe & Central Asia",
+      "plhiv": 1818818,
+      "new_infections": 90940,
+      "art_coverage_pct": 78.4,
+      "share_of_global_pct": 4.8
+    },
+    {
+      "region": "North America",
+      "plhiv": 1255166,
+      "new_infections": 30123,
+      "art_coverage_pct": 80.0,
+      "share_of_global_pct": 3.3
+    },
+    {
+      "region": "Western & Central Europe",
+      "plhiv": 1107823,
+      "new_infections": 26586,
+      "art_coverage_pct": 79.6,
+      "share_of_global_pct": 2.9
+    },
+    {
+      "region": "East Asia & Pacific",
+      "plhiv": 611480,
+      "new_infections": 14674,
+      "art_coverage_pct": 78.0,
+      "share_of_global_pct": 1.6
+    },
+    {
+      "region": "Middle East & North Africa",
+      "plhiv": 200764,
+      "new_infections": 4818,
+      "art_coverage_pct": 80.4,
+      "share_of_global_pct": 0.5
+    }
+  ],
+  "concentration": {
+    "top_region_share_pct": 71.1,
+    "top_3_regions_share_pct": 86.9,
+    "interpretation": "Highly concentrated"
+  }
+}

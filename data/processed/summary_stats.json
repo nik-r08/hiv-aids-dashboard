@@ -1,0 +1,11 @@
+{
+  "latest_year": 2024,
+  "current_plhiv": 40589721,
+  "current_new_infections": 1320271,
+  "current_deaths": 626955,
+  "current_art_coverage": 77.9,
+  "peak_deaths_year": 2004,
+  "peak_deaths_count": 1811617,
+  "infection_decline_since_2000_pct": 58.8,
+  "death_decline_since_peak_pct": 65.4
+}

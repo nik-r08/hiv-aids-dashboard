@@ -1,0 +1,201 @@
+region,year,plhiv,new_infections,art_coverage_pct
+Sub-Saharan Africa,2000,18771271,1608966,1.7
+Sub-Saharan Africa,2001,19435282,1599147,2.3
+Sub-Saharan Africa,2002,18911723,1493373,5.8
+Sub-Saharan Africa,2003,19454707,1473940,13.3
+Sub-Saharan Africa,2004,19323908,1404203,9.5
+Sub-Saharan Africa,2005,20015887,1394548,18.7
+Sub-Saharan Africa,2006,20468600,1366773,23.5
+Sub-Saharan Africa,2007,19889209,1272277,25.5
+Sub-Saharan Africa,2008,21622512,1324378,23.8
+Sub-Saharan Africa,2009,21405178,1254672,29.5
+Sub-Saharan Africa,2010,21475394,1203923,34.4
+Sub-Saharan Africa,2011,21534787,1153878,35.5
+Sub-Saharan Africa,2012,22203135,1136278,37.8
+Sub-Saharan Africa,2013,21773445,1063427,44.5
+Sub-Saharan Africa,2014,22045870,1026706,47.7
+Sub-Saharan Africa,2015,23480351,1041733,46.0
+Sub-Saharan Africa,2016,23007758,971437,55.1
+Sub-Saharan Africa,2017,23110437,927582,54.9
+Sub-Saharan Africa,2018,24472094,932584,60.6
+Sub-Saharan Africa,2019,24279080,877283,61.0
+Sub-Saharan Africa,2020,25847680,884262,68.8
+Sub-Saharan Africa,2021,25853604,836044,68.7
+Sub-Saharan Africa,2022,24825312,757489,70.0
+Sub-Saharan Africa,2023,26172348,752040,75.7
+Sub-Saharan Africa,2024,27191824,734179,79.3
+South & South-East Asia,2000,2053633,149355,4.1
+South & South-East Asia,2001,2157337,149195,4.4
+South & South-East Asia,2002,2314485,152328,12.3
+South & South-East Asia,2003,2591726,162449,12.7
+South & South-East Asia,2004,2430443,145177,15.7
+South & South-East Asia,2005,2584223,147192,17.2
+South & South-East Asia,2006,2730022,148348,21.5
+South & South-East Asia,2007,2703600,140223,25.5
+South & South-East Asia,2008,2771758,137267,29.0
+South & South-East Asia,2009,2758413,130484,29.4
+South & South-East Asia,2010,2788594,126037,34.5
+South & South-East Asia,2011,3026190,130717,37.7
+South & South-East Asia,2012,3182636,131411,40.0
+South & South-East Asia,2013,3165988,124977,41.0
+South & South-East Asia,2014,3140142,118519,47.7
+South & South-East Asia,2015,3333150,120294,48.9
+South & South-East Asia,2016,3316530,114452,49.6
+South & South-East Asia,2017,3360601,110891,57.6
+South & South-East Asia,2018,3530186,111374,60.0
+South & South-East Asia,2019,3548910,107037,62.2
+South & South-East Asia,2020,3545284,102206,66.7
+South & South-East Asia,2021,3736856,102948,69.5
+South & South-East Asia,2022,3704174,97494,67.4
+South & South-East Asia,2023,3963173,99625,73.9
+South & South-East Asia,2024,3808991,91415,79.4
+Eastern Europe & Central Asia,2000,463311,37064,4.1
+Eastern Europe & Central Asia,2001,537190,40587,6.5
+Eastern Europe & Central Asia,2002,562016,40464,10.8
+Eastern Europe & Central Asia,2003,649686,44887,10.8
+Eastern Europe & Central Asia,2004,706262,47083,11.1
+Eastern Europe & Central Asia,2005,771180,49829,15.8
+Eastern Europe & Central Asia,2006,787150,49477,18.0
+Eastern Europe & Central Asia,2007,908390,55713,22.9
+Eastern Europe & Central Asia,2008,980792,58847,26.3
+Eastern Europe & Central Asia,2009,945224,55601,28.3
+Eastern Europe & Central Asia,2010,1093964,63206,33.4
+Eastern Europe & Central Asia,2011,1095144,62249,37.2
+Eastern Europe & Central Asia,2012,1189706,66623,42.2
+Eastern Europe & Central Asia,2013,1284144,70933,42.4
+Eastern Europe & Central Asia,2014,1237979,67525,45.5
+Eastern Europe & Central Asia,2015,1358396,73234,47.6
+Eastern Europe & Central Asia,2016,1366088,72858,53.4
+Eastern Europe & Central Asia,2017,1462939,77243,55.9
+Eastern Europe & Central Asia,2018,1489010,77886,58.5
+Eastern Europe & Central Asia,2019,1538412,79769,63.9
+Eastern Europe & Central Asia,2020,1691849,87008,61.6
+Eastern Europe & Central Asia,2021,1652099,84313,65.5
+Eastern Europe & Central Asia,2022,1723809,87338,71.5
+Eastern Europe & Central Asia,2023,1737689,87444,73.0
+Eastern Europe & Central Asia,2024,1818818,90940,78.4
+Latin America & Caribbean,2000,1253467,91161,0.6
+Latin America & Caribbean,2001,1300369,89929,4.1
+Latin America & Caribbean,2002,1325262,87222,11.7
+Latin America & Caribbean,2003,1434240,89898,8.9
+Latin America & Caribbean,2004,1456819,87020,16.3
+Latin America & Caribbean,2005,1413646,80518,19.5
+Latin America & Caribbean,2006,1576240,85651,18.8
+Latin America & Caribbean,2007,1506720,78146,26.2
+Latin America & Caribbean,2008,1604976,79484,28.4
+Latin America & Caribbean,2009,1651355,78116,31.3
+Latin America & Caribbean,2010,1610549,72793,35.8
+Latin America & Caribbean,2011,1780288,76899,36.4
+Latin America & Caribbean,2012,1760283,72682,36.9
+Latin America & Caribbean,2013,1833076,72360,44.3
+Latin America & Caribbean,2014,1844421,69614,48.6
+Latin America & Caribbean,2015,1871564,67545,50.6
+Latin America & Caribbean,2016,1874019,64671,52.6
+Latin America & Caribbean,2017,1965463,64854,56.3
+Latin America & Caribbean,2018,1996065,62974,58.7
+Latin America & Caribbean,2019,2112160,63704,61.3
+Latin America & Caribbean,2020,2002333,57724,68.8
+Latin America & Caribbean,2021,2235323,61581,65.9
+Latin America & Caribbean,2022,2234307,58807,70.7
+Latin America & Caribbean,2023,2249297,56542,75.4
+Latin America & Caribbean,2024,2258306,54199,76.4
+Western & Central Europe,2000,601730,43762,0.2
+Western & Central Europe,2001,619551,42846,5.0
+Western & Central Europe,2002,642261,42270,9.7
+Western & Central Europe,2003,707521,44347,10.3
+Western & Central Europe,2004,703264,42007,15.7
+Western & Central Europe,2005,729381,41544,18.0
+Western & Central Europe,2006,756635,41115,22.0
+Western & Central Europe,2007,732833,38008,25.9
+Western & Central Europe,2008,802856,39759,25.8
+Western & Central Europe,2009,803901,38027,31.9
+Western & Central Europe,2010,818761,37006,35.8
+Western & Central Europe,2011,904798,39083,35.3
+Western & Central Europe,2012,829957,34268,40.6
+Western & Central Europe,2013,905973,35762,42.7
+Western & Central Europe,2014,947299,35753,43.7
+Western & Central Europe,2015,947977,34212,48.3
+Western & Central Europe,2016,998602,34461,56.7
+Western & Central Europe,2017,948244,31289,54.7
+Western & Central Europe,2018,1017083,32087,58.2
+Western & Central Europe,2019,1011083,30494,62.2
+Western & Central Europe,2020,973895,28076,65.3
+Western & Central Europe,2021,1032540,28445,67.5
+Western & Central Europe,2022,1121875,29527,69.2
+Western & Central Europe,2023,1122996,28229,74.3
+Western & Central Europe,2024,1107823,26586,79.6
+North America,2000,709403,51593,3.1
+North America,2001,747272,51678,4.5
+North America,2002,736342,48462,6.2
+North America,2003,754892,47316,17.4
+North America,2004,827797,49446,12.0
+North America,2005,789330,44958,18.8
+North America,2006,859767,46718,22.1
+North America,2007,863167,44767,23.9
+North America,2008,902551,44697,27.5
+North America,2009,856600,40520,30.0
+North America,2010,917588,41471,34.0
+North America,2011,1052055,45443,37.6
+North America,2012,980212,40472,41.8
+North America,2013,1028135,40585,44.0
+North America,2014,1056286,39867,50.4
+North America,2015,1025332,37004,50.4
+North America,2016,1055118,36411,53.8
+North America,2017,1078649,35592,55.0
+North America,2018,1123128,35433,61.0
+North America,2019,1188982,35860,59.7
+North America,2020,1182986,34104,63.9
+North America,2021,1159485,31942,68.1
+North America,2022,1217546,32045,76.5
+North America,2023,1269133,31903,72.1
+North America,2024,1255166,30123,80.0
+Middle East & North Africa,2000,116599,8479,-1.2
+Middle East & North Africa,2001,107066,7404,8.9
+Middle East & North Africa,2002,118576,7804,6.6
+Middle East & North Africa,2003,122886,7702,6.2
+Middle East & North Africa,2004,124700,7448,15.3
+Middle East & North Africa,2005,131989,7517,15.8
+Middle East & North Africa,2006,132508,7200,19.1
+Middle East & North Africa,2007,136950,7103,22.4
+Middle East & North Africa,2008,137940,6831,25.3
+Middle East & North Africa,2009,146191,6915,32.2
+Middle East & North Africa,2010,146095,6602,33.7
+Middle East & North Africa,2011,144315,6233,36.2
+Middle East & North Africa,2012,154379,6374,45.2
+Middle East & North Africa,2013,153070,6042,46.1
+Middle East & North Africa,2014,166941,6299,46.9
+Middle East & North Africa,2015,174583,6300,50.2
+Middle East & North Africa,2016,171554,5920,52.6
+Middle East & North Africa,2017,179677,5927,58.0
+Middle East & North Africa,2018,173732,5481,56.4
+Middle East & North Africa,2019,179695,5419,60.6
+Middle East & North Africa,2020,184185,5309,67.8
+Middle East & North Africa,2021,185695,5114,68.4
+Middle East & North Africa,2022,192352,5062,73.4
+Middle East & North Africa,2023,182563,4589,73.6
+Middle East & North Africa,2024,200764,4818,80.4
+East Asia & Pacific,2000,345938,25159,-1.8
+East Asia & Pacific,2001,369840,25576,3.9
+East Asia & Pacific,2002,361674,23803,7.1
+East Asia & Pacific,2003,384887,24124,10.3
+East Asia & Pacific,2004,372599,22256,16.5
+East Asia & Pacific,2005,426688,24303,19.1
+East Asia & Pacific,2006,408504,22197,20.6
+East Asia & Pacific,2007,434824,22551,25.4
+East Asia & Pacific,2008,455840,22574,25.9
+East Asia & Pacific,2009,459978,21758,31.4
+East Asia & Pacific,2010,491382,22208,35.1
+East Asia & Pacific,2011,494218,21347,37.0
+East Asia & Pacific,2012,515695,21292,40.8
+East Asia & Pacific,2013,493639,19486,46.0
+East Asia & Pacific,2014,529560,19986,45.4
+East Asia & Pacific,2015,523036,18876,50.1
+East Asia & Pacific,2016,550180,18986,53.1
+East Asia & Pacific,2017,559789,18470,59.2
+East Asia & Pacific,2018,584793,18449,59.4
+East Asia & Pacific,2019,594887,17941,60.1
+East Asia & Pacific,2020,597569,17227,69.0
+East Asia & Pacific,2021,598548,16489,66.8
+East Asia & Pacific,2022,602439,15855,69.5
+East Asia & Pacific,2023,611682,15376,74.1
+East Asia & Pacific,2024,611480,14674,78.0

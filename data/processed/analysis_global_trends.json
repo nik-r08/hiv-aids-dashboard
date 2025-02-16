@@ -1,0 +1,33 @@
+{
+  "period": "2000\u20132024",
+  "plhiv_change": {
+    "start": 26129145,
+    "end": 40589721,
+    "change_pct": 55.3,
+    "cagr": 1.85
+  },
+  "new_infections_change": {
+    "start": 3207099,
+    "end": 1320271,
+    "change_pct": -58.8,
+    "cagr": -3.63
+  },
+  "deaths_change": {
+    "start": 1409074,
+    "end": 626955,
+    "peak_year": 2004,
+    "peak_value": 1811617,
+    "change_from_peak_pct": -65.4
+  },
+  "art_expansion": {
+    "start_coverage": 1.4,
+    "end_coverage": 77.9,
+    "people_on_art_2024": 31356000
+  },
+  "projections_2030": {
+    "new_infections_projected": 940477,
+    "deaths_projected": 441281,
+    "new_infections_trend": "declining",
+    "deaths_trend": "declining"
+  }
+}

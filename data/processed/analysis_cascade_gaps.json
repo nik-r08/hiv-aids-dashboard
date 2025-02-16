@@ -1,0 +1,95 @@
+{
+  "cascade_by_region": [
+    {
+      "region": "Middle East & North Africa",
+      "know_status_pct": 51.3,
+      "on_treatment_pct": 43.8,
+      "viral_suppression_pct": 39.2,
+      "gap_first_95": 43.7,
+      "gap_second_95": 51.2,
+      "gap_third_95": 55.8,
+      "total_gap_score": 150.7,
+      "primary_bottleneck": "suppression"
+    },
+    {
+      "region": "Eastern Europe & Central Asia",
+      "know_status_pct": 62.7,
+      "on_treatment_pct": 51.3,
+      "viral_suppression_pct": 49.6,
+      "gap_first_95": 32.3,
+      "gap_second_95": 43.7,
+      "gap_third_95": 45.4,
+      "total_gap_score": 121.4,
+      "primary_bottleneck": "suppression"
+    },
+    {
+      "region": "East Asia & Pacific",
+      "know_status_pct": 75.5,
+      "on_treatment_pct": 69.4,
+      "viral_suppression_pct": 59.6,
+      "gap_first_95": 19.5,
+      "gap_second_95": 25.6,
+      "gap_third_95": 35.4,
+      "total_gap_score": 80.5,
+      "primary_bottleneck": "suppression"
+    },
+    {
+      "region": "South & South-East Asia",
+      "know_status_pct": 78.1,
+      "on_treatment_pct": 72.0,
+      "viral_suppression_pct": 64.6,
+      "gap_first_95": 16.9,
+      "gap_second_95": 23.0,
+      "gap_third_95": 30.4,
+      "total_gap_score": 70.3,
+      "primary_bottleneck": "suppression"
+    },
+    {
+      "region": "Latin America & Caribbean",
+      "know_status_pct": 81.0,
+      "on_treatment_pct": 75.5,
+      "viral_suppression_pct": 67.5,
+      "gap_first_95": 14.0,
+      "gap_second_95": 19.5,
+      "gap_third_95": 27.5,
+      "total_gap_score": 61.0,
+      "primary_bottleneck": "suppression"
+    },
+    {
+      "region": "Sub-Saharan Africa",
+      "know_status_pct": 88.3,
+      "on_treatment_pct": 81.4,
+      "viral_suppression_pct": 76.1,
+      "gap_first_95": 6.7,
+      "gap_second_95": 13.6,
+      "gap_third_95": 18.9,
+      "total_gap_score": 39.2,
+      "primary_bottleneck": "suppression"
+    },
+    {
+      "region": "North America",
+      "know_status_pct": 91.2,
+      "on_treatment_pct": 82.9,
+      "viral_suppression_pct": 79.0,
+      "gap_first_95": 3.8,
+      "gap_second_95": 12.1,
+      "gap_third_95": 16.0,
+      "total_gap_score": 31.9,
+      "primary_bottleneck": "suppression"
+    },
+    {
+      "region": "Western & Central Europe",
+      "know_status_pct": 92.6,
+      "on_treatment_pct": 87.2,
+      "viral_suppression_pct": 84.6,
+      "gap_first_95": 2.4,
+      "gap_second_95": 7.8,
+      "gap_third_95": 10.4,
+      "total_gap_score": 20.6,
+      "primary_bottleneck": "suppression"
+    }
+  ],
+  "regions_near_target": 0,
+  "highest_gap_region": "Middle East & North Africa",
+  "lowest_gap_region": "Western & Central Europe"
+}
