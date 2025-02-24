@@ -1,0 +1,96 @@
+{
+  "age_pyramid": [
+    {
+      "age_group": "0-14",
+      "total_plhiv": 1995000,
+      "female_plhiv": 997500,
+      "male_plhiv": 997500,
+      "female_pct": 50,
+      "share_of_total": 5.0,
+      "gender_ratio": 1.0
+    },
+    {
+      "age_group": "15-24",
+      "total_plhiv": 3990000,
+      "female_plhiv": 2513700,
+      "male_plhiv": 1476300,
+      "female_pct": 63,
+      "share_of_total": 10.0,
+      "gender_ratio": 1.7
+    },
+    {
+      "age_group": "25-34",
+      "total_plhiv": 9975000,
+      "female_plhiv": 5785500,
+      "male_plhiv": 4189500,
+      "female_pct": 58,
+      "share_of_total": 25.0,
+      "gender_ratio": 1.38
+    },
+    {
+      "age_group": "35-44",
+      "total_plhiv": 11172000,
+      "female_plhiv": 6032880,
+      "male_plhiv": 5139120,
+      "female_pct": 54,
+      "share_of_total": 28.0,
+      "gender_ratio": 1.17
+    },
+    {
+      "age_group": "45-54",
+      "total_plhiv": 7581000,
+      "female_plhiv": 3942120,
+      "male_plhiv": 3638880,
+      "female_pct": 52,
+      "share_of_total": 19.0,
+      "gender_ratio": 1.08
+    },
+    {
+      "age_group": "55+",
+      "total_plhiv": 5187000,
+      "female_plhiv": 2593500,
+      "male_plhiv": 2593500,
+      "female_pct": 50,
+      "share_of_total": 13.0,
+      "gender_ratio": 1.0
+    }
+  ],
+  "key_populations": [
+    {
+      "population": "Gay men & MSM",
+      "share_new_infections": 23,
+      "estimated_size_global": 18000000.0,
+      "prevalence_pct": 7.7
+    },
+    {
+      "population": "People who inject drugs",
+      "share_new_infections": 10,
+      "estimated_size_global": 14000000.0,
+      "prevalence_pct": 5.6
+    },
+    {
+      "population": "Sex workers",
+      "share_new_infections": 8,
+      "estimated_size_global": 9000000.0,
+      "prevalence_pct": 3.1
+    },
+    {
+      "population": "Transgender people",
+      "share_new_infections": 2,
+      "estimated_size_global": 3500000.0,
+      "prevalence_pct": 10.3
+    },
+    {
+      "population": "Prisoners",
+      "share_new_infections": 1,
+      "estimated_size_global": 11000000.0,
+      "prevalence_pct": 3.0
+    },
+    {
+      "population": "Remaining population",
+      "share_new_infections": 56,
+      "estimated_size_global": NaN,
+      "prevalence_pct": NaN
+    }
+  ]
+}
