@@ -25,9 +25,9 @@ PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VIZ_DIR = os.path.join(PROJECT_ROOT, "dashboard", "charts")
 JSON_DIR = os.path.join(PROJECT_ROOT, "dashboard", "data")
 
-# amfAR-inspired color palette
+# Public health dashboard color palette
 COLORS = {
-    "primary": "#C62828",      # amfAR red
+    "primary": "#C62828",      # Primary red
     "secondary": "#1565C0",    # Deep blue
     "accent": "#FF8F00",       # Amber
     "success": "#2E7D32",      # Green

@@ -36,7 +36,7 @@ The synthetic data engine generates country-level and global indicators anchored
 ### Step 4: Visualization (`04_visualizations.py`)
 - Plotly interactive charts (HTML export)
 - JSON data export for React dashboard
-- Color palette aligned with amfAR brand
+- Color palette aligned with public health branding
 
 ## Limitations
 

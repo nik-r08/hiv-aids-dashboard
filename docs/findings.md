@@ -52,7 +52,7 @@ in Eastern Europe & Central Asia and the Middle East & North Africa.
 Across most regions, the third 95 (viral suppression among those 
 on treatment) remains the most challenging target to achieve.
 
-## 5. Implications for amfAR
+## 5. Implications for Public Health Policy
 
 - **Research priorities**: Focus on populations and regions where 
   the epidemic is growing (EECA, key populations)

@@ -2,7 +2,7 @@
 
 **A comprehensive data analysis and interactive visualization platform for HIV/AIDS prevalence trends, demographics, and geographic distribution.**
 
-Built as a portfolio project demonstrating healthcare data analytics capabilities, with relevance to organizations like [amfAR](https://www.amfar.org/) — The Foundation for AIDS Research.
+Built as a portfolio project demonstrating healthcare data analytics capabilities using publicly available epidemiological data.
 
 ---
 
@@ -101,9 +101,9 @@ python -m http.server 8000 --directory dashboard
 
 ## 📈 Key Findings
 
-- Global new HIV infections have declined ~XX% since 2010
-- Sub-Saharan Africa continues to bear the highest burden (~XX% of global cases)
-- Treatment access has expanded significantly, with XX countries meeting 95-95-95 targets
+- Global new HIV infections have declined ~59% since 2000
+- Sub-Saharan Africa continues to bear the highest burden (~65% of global cases)
+- Treatment access has expanded significantly, with ART coverage reaching ~78%
 - Key populations (MSM, PWID, sex workers) remain disproportionately affected
 - Gender disparities persist, particularly among young women in sub-Saharan Africa
 
@@ -123,13 +123,13 @@ The dashboard tracks progress toward the UNAIDS Fast-Track targets:
 | CDC | HIV Surveillance Reports | https://www.cdc.gov/hiv/data-research/ |
 | World Bank | Population & development indicators | https://data.worldbank.org/ |
 
-## 🤝 Relevance to amfAR
+## 💡 Skills Demonstrated
 
-This project demonstrates:
-- Deep understanding of HIV/AIDS epidemiology and public health metrics
-- Ability to work with complex, multi-source healthcare datasets
-- Data storytelling skills relevant to research communication
-- Technical proficiency in modern data analysis tools
+- Working with complex, multi-source healthcare datasets
+- End-to-end data pipeline (collection → cleaning → analysis → visualization)
+- Statistical analysis and trend projection
+- Interactive data storytelling and dashboard design
+- Python proficiency (pandas, NumPy, Plotly, SciPy)
 
 ## 📄 License
 
